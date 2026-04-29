@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  margin: 0;
+  background: #f5f8fb;
+  color: #07182f;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+input,
+select,
+textarea {
+  @apply w-full rounded-md border border-slate-200 bg-white px-3 py-2 text-sm outline-none transition focus:border-aegean focus:ring-2 focus:ring-aegean/20;
+}
+
+label {
+  @apply text-xs font-semibold uppercase tracking-wide text-slate-500;
+}
+
+button {
+  @apply rounded-md;
+}
